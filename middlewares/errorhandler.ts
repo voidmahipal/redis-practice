@@ -1,4 +1,4 @@
-import { type Response,type NextFunction,type Request, response } from "express";
+import { type Response,type NextFunction,type Request } from "express";
 import { errorResponse } from "../utilis/responses.js";
 
 export default function errorHandler(err : any,req:Request,res:Response,next : NextFunction) {
